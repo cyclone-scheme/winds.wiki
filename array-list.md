@@ -8,7 +8,7 @@ various other structures.
 ## Procedures
 
 - [`array-list`](#array-list)
-- [`array-list?`](#array-list1)
+- [`array-list?`](#array-list-1)
 - [`array-list-delete!`](#array-list-delete)
 - [`array-list-empty?`](#array-list-empty) 
 - [`array-list-insert!`](#array-list-insert)
