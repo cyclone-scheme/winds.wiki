@@ -51,6 +51,8 @@ Returns ``#t`` if ``obj`` is an array list, and ``#f`` otherwise.
 
 **Space complexity:** *O(1)* (worst-case)
 
+#### array-list-empty?
+
 ```(array-list-empty? array-list)```
 
 Returns ``#t`` if ``array-list`` contains no items, and ``#f`` otherwise.
