@@ -1,13 +1,10 @@
 # Welcome to the cyclone-winds wiki!
 
-[Packages](packages)
+If you want to contribute, please take a look at the [Roadmap](roadmap) for Cyclone Winds!
 
-[Roadmap](roadmap)
+Packages available (on editing please insert package links in alpabetical order):
 
-
-This is intended to be a list of packages available. Please insert package links in alpabetical order.
-
-- [(cyclone array-list)](https://github.com/cyclone-scheme/cyclone-winds/wiki/array-list)
-- [(cyclone iset)](https://github.com/cyclone-scheme/cyclone-winds/wiki/iset)
+- [array-list](packages/array-list)
+- [(cyclone iset)](packages/iset)
 
 
