@@ -6,5 +6,6 @@ Packages available (on editing please insert package links in alpabetical order)
 
 - [array-list](array-list)
 - [iset](iset)
+- [SRFI 26](srfi-26)
 
 
