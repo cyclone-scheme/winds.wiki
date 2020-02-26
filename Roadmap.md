@@ -3,7 +3,7 @@
 This is a Roadmap for Cyclone Winds development and packaging planning. Please feel free to contribute.
 
 C bindings:
-- [libcurl](https://github.com/justinethier/justinethier-misc/tree/master/curl) [in progress - Justin Ethier]
+- [libcurl](https://github.com/cyclone-scheme/curl) [in progress - Justin Ethier]
 - SQLite3 (see [Chibi's implementation](http://snow-fort.org/s/gmail.com/alexshinn/chibi/sqlite3/0.7/chibi-sqlite3-0.7.tgz))
 - [SSL](http://snow-fort.org/s/gmail.com/alexshinn/chibi/ssl/0.1/index.html)
 
