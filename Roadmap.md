@@ -15,3 +15,5 @@ R7RS ports
 - [SHA2](http://snow-fort.org/s/gmail.com/alexshinn/chibi/crypto/sha2/0.7.3/index.html)
 - [SXML](http://snow-fort.org/s/gmail.com/alexshinn/chibi/sxml/0.7.3/index.html) - [DONE - Arthur Maciel 02/2020]
 - [SSQL](http://wiki.call-cc.org/eggref/4/ssql) (See [Chibis sqlite3 source code](http://snow-fort.org/s/gmail.com/alexshinn/chibi/sqlite3/0.7/chibi-sqlite3-0.7.tgz) and search for "ssql->sql" - [GAVE UP - Arthur Maciel 02/2020 - ssql from chibi can't handle JOINs and ssql from CHICKEN uses 'define-for-syntax' which couldn't be substituted AFAIK in Cyclone)
+- JSON reader/writer - [DONE - Arthur Maciel 02/2020]
+- Regexp support (irregex) - [DONE - Arthur Maciel 02/2020]
