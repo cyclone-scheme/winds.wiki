@@ -1,0 +1,1 @@
+Please see as reference Chibi's pathname library: http://synthcode.com/scheme/chibi/lib/chibi/pathname.html.
