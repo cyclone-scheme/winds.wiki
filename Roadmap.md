@@ -14,9 +14,10 @@ This is a Roadmap for Cyclone Winds development and packaging planning. Please f
 - [PDF](https://github.com/chaw/r7rs-libs/blob/master/rebottled/cl-pdf.sld) library
 
 ## Ports specifically from Chibi (in order of priority):
-- quoted printable
+- ~~quoted printable~~
 - base64
 - mime
+- scribble / docs / chibi-doc
 
 ## TBD for Cyclone Winds itself:
 - ask whether to reinstall already installed dependencies
