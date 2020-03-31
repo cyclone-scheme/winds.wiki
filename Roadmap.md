@@ -15,7 +15,7 @@ This is a Roadmap for Cyclone Winds development and packaging planning. Please f
 
 ## Ports specifically from Chibi (in order of priority):
 - ~~quoted printable~~
-- base64
+- ~~base64~~
 - mime
 - scribble / docs / chibi-doc
 
