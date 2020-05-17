@@ -2,6 +2,9 @@
 
 This is a Roadmap for Cyclone Winds development and packaging planning. Please feel free to contribute.
 
+## Package or internal? 
+- Fully support [SRFI-89](https://srfi.schemers.org/srfi-89/srfi-89.html) for optional parameters. 
+
 ## C bindings:
 - [libcurl](https://github.com/cyclone-scheme/curl) [IN PROGRESS - Justin Ethier]
 - SQLite3 (see [Chibi's implementation](http://snow-fort.org/s/gmail.com/alexshinn/chibi/sqlite3/0.7/chibi-sqlite3-0.7.tgz))
