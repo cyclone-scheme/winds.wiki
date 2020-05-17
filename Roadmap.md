@@ -5,7 +5,7 @@ This is a Roadmap for Cyclone Winds development and packaging planning. Please f
 ## C bindings:
 - [libcurl](https://github.com/cyclone-scheme/curl) [IN PROGRESS - Justin Ethier]
 - SQLite3 (see [Chibi's implementation](http://snow-fort.org/s/gmail.com/alexshinn/chibi/sqlite3/0.7/chibi-sqlite3-0.7.tgz))
-- [SSL](http://snow-fort.org/s/gmail.com/alexshinn/chibi/ssl/0.1/index.html)
+- [SSL from CHICKEN] (https://code.call-cc.org/svn/chicken-eggs/release/5/openssl/trunk/openssl.scm) - if too complex port at least from [Chibi](http://snow-fort.org/s/gmail.com/alexshinn/chibi/ssl/0.1/index.html)
 
 ## Scheme ports
 - [PostgreSQL](https://github.com/ktakashi/r7rs-postgresql)
