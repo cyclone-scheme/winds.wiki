@@ -1,4 +1,4 @@
-# Welcome to the cyclone-winds wiki!
+# Welcome to the Cyclone Winds wiki!
 
 If you want to **contribute**, please take a look at the [Roadmap](roadmap).
 
