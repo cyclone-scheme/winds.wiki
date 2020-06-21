@@ -1,6 +1,6 @@
 # Cyclone Winds Roadmap
 
-This is a Roadmap for Cyclone Winds development and packaging planning. Please feel free to contribute.
+This is a Roadmap for Cyclone Winds development and packaging planning. Please feel free to **contribute** by editing this file! Wish-lists are welcomed.
 
 ## Package or internal? 
 - Fully support [SRFI-89](https://srfi.schemers.org/srfi-89/srfi-89.html) for optional parameters. 
@@ -8,7 +8,7 @@ This is a Roadmap for Cyclone Winds development and packaging planning. Please f
 ## C bindings:
 - [libcurl](https://github.com/cyclone-scheme/curl) [IN PROGRESS - Justin Ethier]
 - SQLite3 (see [Chibi's implementation](http://snow-fort.org/s/gmail.com/alexshinn/chibi/sqlite3/0.7/chibi-sqlite3-0.7.tgz))
-- [SSL from CHICKEN] (https://code.call-cc.org/svn/chicken-eggs/release/5/openssl/trunk/openssl.scm) - if too complex port at least from [Chibi](http://snow-fort.org/s/gmail.com/alexshinn/chibi/ssl/0.1/index.html)
+- [SSL from CHICKEN](https://code.call-cc.org/svn/chicken-eggs/release/5/openssl/trunk/openssl.scm) - if too complex port at least from [Chibi](http://snow-fort.org/s/gmail.com/alexshinn/chibi/ssl/0.1/index.html)
 
 ## Scheme ports
 - [PostgreSQL](https://github.com/ktakashi/r7rs-postgresql)
