@@ -189,3 +189,4 @@ OF THE POSSIBILITY OF SUCH DAMAGE.
 ---------------
 # Contributions from the community:
 
+Cyclone depends heavily on CHICKEN and Chibi! Thanks to those who made this path possible!
