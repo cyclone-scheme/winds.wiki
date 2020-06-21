@@ -2,20 +2,31 @@
 
 If you want to **contribute**, please take a look at the [Roadmap](roadmap).
 
-Packages available (on editing please insert package links in alphabetical order):
+Packages available:
 
-- [array-list](array-list)
-- [char-set](char-set)
-- [csv](csv)
-- [curl](curl)
-- [irregex](irregex)
-- [iset](iset)
-- [json](json)
-- [packrat](packrat)
-- [pathname](pathname)
-- [srfi-26](srfi-26)
-- [string](string)
-- [sxml](sxml)
+|Package|Description|License|Author(s)|Maintainer(s)|Version|
+|-------|-----------|-------|---------|-------------|:-----:|
+|[array-list](https://github.com/cyclone-scheme/cyclone-winds/wiki/array-list)|Array list data structure|MIT|Koz Ross|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[base64](https://github.com/cyclone-scheme/cyclone-winds/wiki/base64)|base64 encoding/decoding library|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[char-set](https://github.com/cyclone-scheme/cyclone-winds/wiki/char-set)|Char-set library ported from Chibi Scheme|BSD|Arthur Maciel <arthurmaciel at gmail dot com>|Arthur Maciel <arthurmaciel at gmail dot com>|0.2|
+|[clojurian](https://github.com/cyclone-scheme/cyclone-winds/wiki/clojurian)|A collection of modules providing syntax and utility functions inspired by [Clojure](https://clojure.com).|BSD|Moritz Heidkamp <http://wiki.call-cc.org/users/moritz-heidkamp>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
+|[csv](https://github.com/cyclone-scheme/cyclone-winds/wiki/csv)|csv library : functions to read/write CSV data from/to a port|BSD|Peter Lane|Arthur Maciel <arthurmaciel at gmail dot com|0.1|
+|[curl](https://github.com/cyclone-scheme/cyclone-winds/wiki/curl)|Bindings for the cURL library|MIT|Justin Ethier|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[irregex](https://github.com/cyclone-scheme/cyclone-winds/wiki/irregex)|IrRegular Expressions|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
+|[iset](https://github.com/cyclone-scheme/cyclone-winds/wiki/iset)|Chibi's iset library ported to Cyclone Scheme|BSD|Arthur Maciel <arthurmaciel@gmail.com>|Arthur Maciel <arthurmaciel@gmail.com>|0.1|
+|[json](https://github.com/cyclone-scheme/cyclone-winds/wiki/json)|JSON parser library|BSD|LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
+|[mime](https://github.com/cyclone-scheme/cyclone-winds/wiki/mime)|A library to parse MIME headers and bodies into SXML|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[packrat](https://github.com/cyclone-scheme/cyclone-winds/wiki/packrat)|Packrat Parser Library|MIT|Peter Lane, LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
+|[pathname](https://github.com/cyclone-scheme/cyclone-winds/wiki/pathname)|A general, non-filesystem-specific pathname library|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
+|[quoted-printable](https://github.com/cyclone-scheme/cyclone-winds/wiki/quoted-printable)|QP encoding library|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[sha2](https://github.com/cyclone-scheme/cyclone-winds/wiki/sha2)|Native implementation of SHA-2 digest algorithms|BSD|Alex Shinn, Alexei Lozovsky|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[srfi-145](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-145)|Assumptions|MIT|Marc Nieper-Wißkirchen|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[srfi-152](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-152)|String Library (reduced)|MIT|John Cowan|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[srfi-173](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-173)|Hooks|MIT|Amirouche Boubekki|Justin Ethier <justin.ethier at gmail dot com>|0.3|
+|[srfi-26](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-26)|Notation for Specializing Parameters without Currying|MIT|Sebastian Egner|Justin Ethier <justin.ethier at gmail dot com>|0.1|
+|[string](https://github.com/cyclone-scheme/cyclone-winds/wiki/string)|Cursor-oriented string library ported from Chibi|BSD|Arthur Maciel <arthurmaciel at gmail dot com|Arthur Maciel <arthurmaciel at gmail dot com|0.3|
+|[sxml](https://github.com/cyclone-scheme/cyclone-winds/wiki/sxml)|SXML is a native representation of XML in terms of standard Scheme data types|BSD|Oleg Kiselyov (specification), Alex Shinn (code)|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
+|[uri](https://github.com/cyclone-scheme/cyclone-winds/wiki/uri)|Library for parsing and constructing URI objects|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com|0.1|
 
 
-
+*The above content was automatically generated on last Cyclone Winds update.*

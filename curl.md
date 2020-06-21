@@ -1,17 +1,4 @@
-# cURL
+*Content automatically generated. Contributions from the community are very welcomed at the **bottom** of this file.*
 
-cURL bindings for Cyclone Scheme
+Cyclone Scheme bindings for the [cURL library](https://curl.haxx.se/).---------------# Contributions from the community:
 
-- [`curl-global-init`](#curl-global-init)
-- [`curl-easy-init`](#curl-easy-init)
-- [`curl-easy-cleanup`](#curl-easy-cleanup)
-- [`curl-easy-setopt`](#curl-easy-setopt)
-- [`curl-easy-perform`](#curl-easy-perform)
-- [`curl-version`](#curl-version)
-
-## curl-global-init
-## curl-easy-init
-## curl-easy-cleanup
-## curl-easy-setopt
-## curl-easy-perform
-## curl-version
