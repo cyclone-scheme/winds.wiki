@@ -234,3 +234,4 @@ data-structures
 ---------------
 # Contributions from the community:
 
+No tests are included in [source code](https://github.com/cyclone-scheme/char-set).
