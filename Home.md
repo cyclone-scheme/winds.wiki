@@ -8,7 +8,7 @@ Packages available:
 |-------|-----------|:-----:|---------|-------------|:-----:|
 |[array-list](https://github.com/cyclone-scheme/cyclone-winds/wiki/array-list)|Array list data structure|MIT|Koz Ross|Justin Ethier <justin.ethier at gmail dot com>|0.1|
 |[base64](https://github.com/cyclone-scheme/cyclone-winds/wiki/base64)|base64 encoding/decoding library|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.1|
-|[char-set](https://github.com/cyclone-scheme/cyclone-winds/wiki/char-set)|Char-set library ported from Chibi Scheme|BSD|Arthur Maciel <arthurmaciel at gmail dot com>|Arthur Maciel <arthurmaciel at gmail dot com>|0.2|
+|[char-set](https://github.com/cyclone-scheme/cyclone-winds/wiki/char-set)|Char-set library ported from Chibi Scheme|BSD|Alex Shinn|Arthur Maciel|0.2|
 |[clojurian](https://github.com/cyclone-scheme/cyclone-winds/wiki/clojurian)|A collection of modules providing syntax and utility functions inspired by [Clojure](https://clojure.com).|BSD|Moritz Heidkamp <http://wiki.call-cc.org/users/moritz-heidkamp>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
 |[csv](https://github.com/cyclone-scheme/cyclone-winds/wiki/csv)|csv library : functions to read/write CSV data from/to a port|BSD|Peter Lane|Arthur Maciel <arthurmaciel at gmail dot com|0.1|
 |[curl](https://github.com/cyclone-scheme/cyclone-winds/wiki/curl)|Bindings for the cURL library|MIT|Justin Ethier|Justin Ethier <justin.ethier at gmail dot com>|0.2|
