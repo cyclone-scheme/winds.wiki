@@ -16,7 +16,7 @@
 - [Tags](#Tags) 
 
 ## Intro 
-Char-set library ported from Chibi Scheme
+Char-set library ported from Chibi Scheme ([source code](https://github.com/cyclone-scheme/char-set)).
 
 ## Dependencies 
 - [iset](https://github.com/cyclone-scheme/cyclone-winds/wiki/iset)
