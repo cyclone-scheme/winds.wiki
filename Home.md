@@ -16,7 +16,7 @@ Packages available:
 |[irregex](https://github.com/cyclone-scheme/cyclone-winds/wiki/irregex)|IrRegular Expressions|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
 |[iset](https://github.com/cyclone-scheme/cyclone-winds/wiki/iset)|Chibi's iset library ported to Cyclone Scheme|BSD|Alex Shinn|Arthur Maciel|0.1|
 |[json](https://github.com/cyclone-scheme/cyclone-winds/wiki/json)|JSON parser library|BSD|LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
-|[md5](https://github.com/cyclone-scheme/cyclone-winds/wiki/md5)|Implementation of the MD5 (Message Digest) cryptographic hash.|BSD|Justin Ethier|Arthur Maciel|0.1|
+|[md5](https://github.com/cyclone-scheme/cyclone-winds/wiki/md5)|Implementation of the MD5 (Message Digest) cryptographic hash.|BSD|Justin Ethier|Arthur Maciel|0.2|
 |[mime](https://github.com/cyclone-scheme/cyclone-winds/wiki/mime)|A library to parse MIME headers and bodies into SXML|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.2|
 |[packrat](https://github.com/cyclone-scheme/cyclone-winds/wiki/packrat)|Packrat Parser Library|MIT|Peter Lane, LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
 |[pathname](https://github.com/cyclone-scheme/cyclone-winds/wiki/pathname)|A general, non-filesystem-specific pathname library|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
