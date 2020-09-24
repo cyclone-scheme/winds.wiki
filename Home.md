@@ -26,6 +26,7 @@ Packages available:
 |[srfi-145](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-145)|Assumptions|MIT|Marc Nieper-Wißkirchen|Justin Ethier <justin.ethier at gmail dot com>|0.1|
 |[srfi-152](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-152)|String Library (reduced)|MIT|John Cowan|Justin Ethier <justin.ethier at gmail dot com>|0.1|
 |[srfi-173](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-173)|Hooks|MIT|Amirouche Boubekki|Justin Ethier <justin.ethier at gmail dot com>|0.3|
+|[srfi-197](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-197)|Pipeline Operators|MIT|Adam Nelson|Justin Ethier <justin.ethier at gmail dot com>|0.2|
 |[srfi-26](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-26)|Notation for Specializing Parameters without Currying|MIT|Sebastian Egner|Justin Ethier <justin.ethier at gmail dot com>|0.1|
 |[srfi-41](https://github.com/cyclone-scheme/cyclone-winds/wiki/srfi-41)|Streams|MIT|Philip L. Bewig, Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.1|
 |[string](https://github.com/cyclone-scheme/cyclone-winds/wiki/string)|Cursor-oriented string library ported from Chibi|BSD|Arthur Maciel <arthurmaciel at gmail dot com|Arthur Maciel <arthurmaciel at gmail dot com|0.3|
