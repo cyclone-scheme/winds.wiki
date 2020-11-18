@@ -18,7 +18,7 @@ Packages available:
 |[json](https://github.com/cyclone-scheme/cyclone-winds/wiki/json)|JSON parser library|BSD|LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
 |[md5](https://github.com/cyclone-scheme/cyclone-winds/wiki/md5)|Implementation of the MD5 (Message Digest) cryptographic hash.|BSD|Justin Ethier|Arthur Maciel|0.2|
 |[mime](https://github.com/cyclone-scheme/cyclone-winds/wiki/mime)|A library to parse MIME headers and bodies into SXML|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.2|
-|[packrat](https://github.com/cyclone-scheme/cyclone-winds/wiki/packrat)|Packrat Parser Library|MIT|Peter Lane, LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
+|[packrat](https://github.com/cyclone-scheme/cyclone-winds/wiki/packrat)|Packrat Parser Library|MIT|Peter Lane, LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.2|
 |[pathname](https://github.com/cyclone-scheme/cyclone-winds/wiki/pathname)|A general, non-filesystem-specific pathname library|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
 |[postgresql](https://github.com/cyclone-scheme/cyclone-winds/wiki/postgresql)|PostgreSQL socket frontend interface library written in pure R7RS Scheme.|BSD|Takashi Kato|Justin Ethier|0.1|
 |[quoted-printable](https://github.com/cyclone-scheme/cyclone-winds/wiki/quoted-printable)|QP encoding library|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.2|
