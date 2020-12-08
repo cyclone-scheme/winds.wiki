@@ -32,7 +32,7 @@ Packages available:
 |[string](https://github.com/cyclone-scheme/cyclone-winds/wiki/string)|Cursor-oriented string library ported from Chibi|BSD|Arthur Maciel <arthurmaciel at gmail dot com|Arthur Maciel <arthurmaciel at gmail dot com|0.3|
 |[sxml](https://github.com/cyclone-scheme/cyclone-winds/wiki/sxml)|SXML is a native representation of XML in terms of standard Scheme data types|BSD|Oleg Kiselyov (specification), Alex Shinn (code)|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
 |[syslog](https://github.com/cyclone-scheme/cyclone-winds/wiki/syslog)|POSIX syslog|MIT|Justin Ethier|Justin Ethier <justin.ethier at gmail dot com>|0.1|
-|[temple](https://github.com/cyclone-scheme/cyclone-winds/wiki/temple)|Web template engine|MIT|Justin Ethier|Justin Ethier|0.2|
+|[temple](https://github.com/cyclone-scheme/cyclone-winds/wiki/temple)|Web template engine|MIT|Justin Ethier|Justin Ethier|0.3|
 |[uri](https://github.com/cyclone-scheme/cyclone-winds/wiki/uri)|Library for parsing and constructing URI objects|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com|0.1|
 
 
