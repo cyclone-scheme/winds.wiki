@@ -20,7 +20,7 @@ Packages available:
 |[mime](https://github.com/cyclone-scheme/winds/wiki/mime)|A library to parse MIME headers and bodies into SXML|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.2|
 |[packrat](https://github.com/cyclone-scheme/winds/wiki/packrat)|Packrat Parser Library|MIT|Peter Lane, LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.2|
 |[pathname](https://github.com/cyclone-scheme/winds/wiki/pathname)|A general, non-filesystem-specific pathname library|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
-|[popen](https://github.com/cyclone-scheme/winds/wiki/popen)|POSIX popen|MIT|Justin Ethier|Justin Ethier <justin.ethier at gmail dot com>|0.2|
+|[popen](https://github.com/cyclone-scheme/winds/wiki/popen)|POSIX popen|MIT|Justin Ethier|Justin Ethier <justin.ethier at gmail dot com>|0.3|
 |[postgresql](https://github.com/cyclone-scheme/winds/wiki/postgresql)|PostgreSQL socket frontend interface library written in pure R7RS Scheme.|BSD|Takashi Kato|Justin Ethier|0.1|
 |[python](https://github.com/cyclone-scheme/winds/wiki/python)|A Python FFI library|BSD|Ivan Raikov Arthur Maciel|Arthur Maciel|0.1|
 |[quoted-printable](https://github.com/cyclone-scheme/winds/wiki/quoted-printable)|QP encoding library|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.2|
