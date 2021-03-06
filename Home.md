@@ -8,6 +8,7 @@ Packages available:
 |-------|-----------|:-----:|---------|-------------|:-----:|
 |[array-list](https://github.com/cyclone-scheme/winds/wiki/array-list)|Array list data structure|MIT|Koz Ross|Justin Ethier <justin.ethier at gmail dot com>|0.1|
 |[base64](https://github.com/cyclone-scheme/winds/wiki/base64)|Implementation of Base64 encoding / decoding|BSD|Alex Shinn|Justin Ethier|0.3|
+|[benchmark](https://github.com/cyclone-scheme/winds/wiki/benchmark)|A very simple benchmark library|BSD|Arthur Maciel|Arthur Maciel|0.1|
 |[bytevector](https://github.com/cyclone-scheme/winds/wiki/bytevector)|Additional bytevector utilities.|BSD|Alex Shinn|Arthur Maciel|0.1|
 |[char-set](https://github.com/cyclone-scheme/winds/wiki/char-set)|Char-set library ported from Chibi Scheme|BSD|Alex Shinn|Arthur Maciel|0.2|
 |[clojurian](https://github.com/cyclone-scheme/winds/wiki/clojurian)|A collection of modules providing syntax and utility functions inspired by [Clojure](https://clojure.com).|BSD|Moritz Heidkamp <http://wiki.call-cc.org/users/moritz-heidkamp>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
