@@ -24,10 +24,6 @@ This is a Roadmap for Cyclone Winds development and packaging planning. Please f
 - ~~scribble~~ / docs / chibi-doc
 
 ## TBD for Cyclone Winds itself:
-- ~~ask whether to reinstall already installed dependencies~~
-- support package version
-- create a complementary and more informative index
-- automate package statistics generation (like data to create a dependency graph?)
-- parallelize package installs?
+Please take a look at the [issues](https://github.com/cyclone-scheme/winds/issues) list.
 
 
