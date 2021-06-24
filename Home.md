@@ -14,7 +14,7 @@ Packages available:
 |[clojurian](https://github.com/cyclone-scheme/winds/wiki/clojurian)|A collection of modules providing syntax and utility functions inspired by [Clojure](https://clojure.com).|BSD|Moritz Heidkamp <http://wiki.call-cc.org/users/moritz-heidkamp>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
 |[csv](https://github.com/cyclone-scheme/winds/wiki/csv)|csv library : functions to read/write CSV data from/to a port|BSD|Peter Lane|Arthur Maciel <arthurmaciel at gmail dot com|0.1|
 |[curl](https://github.com/cyclone-scheme/winds/wiki/curl)|Bindings for the cURL library|MIT|Justin Ethier|Justin Ethier <justin.ethier at gmail dot com>|0.2|
-|[dummy-test-package](https://github.com/cyclone-scheme/winds/wiki/dummy-test-package)|Just a dummy test package useful for testing Winds|BSD|Arthur Maciel|Arthur Maciel|0.1|
+|[dummy-test-package](https://github.com/cyclone-scheme/winds/wiki/dummy-test-package)|Just a dummy test package useful for testing Winds|BSD|Arthur Maciel|Arthur Maciel|0.1.2|
 |[irregex](https://github.com/cyclone-scheme/winds/wiki/irregex)|IrRegular Expressions|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
 |[iset](https://github.com/cyclone-scheme/winds/wiki/iset)|Chibi's iset library ported to Cyclone Scheme|BSD|Alex Shinn|Arthur Maciel|0.1|
 |[json](https://github.com/cyclone-scheme/winds/wiki/json)|JSON parser library|BSD|LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1|
