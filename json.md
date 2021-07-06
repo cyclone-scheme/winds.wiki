@@ -1,8 +1,16 @@
 *Content automatically generated. Contributions from the community are very welcomed at the **bottom** of this file.*
 
-No documentation provided.
+# json
+JSON parser library
 
-Please consider contacting the package author.
+JSON | Scheme 
+-----|--------
+Object | Vector: `#((symbol . value) (symbol . value) ...)`
+Array | List: `(element ...)`
+String | String
+Number | Number
+Boolean | Boolean
 
-Back to [index](https://github.com/cyclone-scheme/cyclone-winds/wiki/).
+---------------
+# Contributions from the community:
 

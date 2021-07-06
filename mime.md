@@ -259,7 +259,7 @@ Alex Shinn
 Justin Ethier
 
 ## Version 
-0.2
+"0.2.0"
 
 ## License 
 BSD
