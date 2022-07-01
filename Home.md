@@ -12,7 +12,7 @@ Packages available:
 |[bytevector](https://github.com/cyclone-scheme/winds/wiki/bytevector)|Additional bytevector utilities.|BSD|Alex Shinn|Arthur Maciel|0.1.0|
 |[char-set](https://github.com/cyclone-scheme/winds/wiki/char-set)|Char-set library ported from Chibi Scheme|BSD|Alex Shinn|Arthur Maciel|0.3.0|
 |[clojurian](https://github.com/cyclone-scheme/winds/wiki/clojurian)|A collection of modules providing syntax and utility functions inspired by [Clojure](https://clojure.com).|BSD|Moritz Heidkamp <http://wiki.call-cc.org/users/moritz-heidkamp>|Arthur Maciel <arthurmaciel at gmail dot com>|0.1.0|
-|[csv](https://github.com/cyclone-scheme/winds/wiki/csv)|csv library : functions to read/write CSV data from/to a port|BSD|Peter Lane|Arthur Maciel <arthurmaciel at gmail dot com|0.1.0|
+|[csv](https://github.com/cyclone-scheme/winds/wiki/csv)|A CSV reader/writer library, RFC4180 compliant|BSD|Peter Lane|Arthur Maciel <arthurmaciel at gmail dot com|0.1.1|
 |[curl](https://github.com/cyclone-scheme/winds/wiki/curl)|Bindings for the cURL library|MIT|Justin Ethier|Justin Ethier <justin.ethier at gmail dot com>|0.2.0|
 |[dummy-test-package](https://github.com/cyclone-scheme/winds/wiki/dummy-test-package)|Just a dummy test package useful for testing Winds|BSD|Arthur Maciel|Arthur Maciel|0.1.2|
 |[irregex](https://github.com/cyclone-scheme/winds/wiki/irregex)|IrRegular Expressions|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1.0|
@@ -23,7 +23,7 @@ Packages available:
 |[packrat](https://github.com/cyclone-scheme/winds/wiki/packrat)|Packrat Parser Library|MIT|Peter Lane, LShift Ltd. <query at lshift dot net> ,Tony Garnock-Jones <tonyg at kcbbs dot gen dot nz>|Arthur Maciel <arthurmaciel at gmail dot com>|0.2.0 0.0|
 |[pathname](https://github.com/cyclone-scheme/winds/wiki/pathname)|A general, non-filesystem-specific pathname library|BSD|Alex Shinn|Arthur Maciel <arthurmaciel at gmail dot com>|0.1.0|
 |[popen](https://github.com/cyclone-scheme/winds/wiki/popen)|POSIX popen|MIT|Justin Ethier|Justin Ethier <justin.ethier at gmail dot com>|0.4.0|
-|[python](https://github.com/cyclone-scheme/winds/wiki/python)|A Python FFI library|BSD|Ivan Raikov Arthur Maciel|Arthur Maciel|0.2.0|
+|[python](https://github.com/cyclone-scheme/winds/wiki/python)|A Python FFI library|BSD|Ivan Raikov Arthur Maciel|Arthur Maciel|0.3.0|
 |[quoted-printable](https://github.com/cyclone-scheme/winds/wiki/quoted-printable)|QP encoding library|BSD|Alex Shinn|Justin Ethier <justin.ethier at gmail dot com>|0.2.0|
 |[sha2](https://github.com/cyclone-scheme/winds/wiki/sha2)|Native implementation of SHA-2 digest algorithms|BSD|Alex Shinn, Alexei Lozovsky|Justin Ethier <justin.ethier at gmail dot com>|0.3.0|
 |[srfi-152](https://github.com/cyclone-scheme/winds/wiki/srfi-152)|String Library (reduced)|MIT|John Cowan|Justin Ethier <justin.ethier at gmail dot com>|0.1.0|
